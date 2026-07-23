@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>SparkleClean Abu Dhabi</title>
+ <style>
+ body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; color: #333; }
+ header { background: #008080; color: #fff; padding: 1rem 0; text-align: center; }
+ .logo-section { display: flex; align-items: center; justify-content: center; gap: 1rem; }
+ .logo-img { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; }
+ header h1 { margin: 0; display: inline-block; }
+ nav { display: flex; justify-content: center; background: #e0f2f1; padding: 0.5rem 0; }
+ nav a { margin: 0 1rem; text-decoration: none; color: #008080; font-weight: bold; }
+ .hero { text-align: center; padding: 3rem 1rem; background: #f4fbfb; }
+ .hero h1 { color: #008080; }
+ .team-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; padding: 2rem 1rem; max-width: 1000px; margin: auto; }
+ .team-member { text-align: center; }
+ .team-member img { width: 100%; max-width: 250px; height: 250px; border-radius: 12px; object-fit: cover; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+ .team-member p { margin-top: 1rem; font-weight: bold; color: #008080; }
+ .services { padding: 2rem 1rem; max-width: 800px; margin: auto; }
+ .services h2 { text-align: center; color: #008080; }
+ .service-item { display: flex; justify-content: space-between; border-bottom: 1px solid #ccc; padding: 0.5rem 0; }
+ .booking { background: #e0f2f1; padding: 2rem 1rem; text-align: center; }
+ .booking form { max-width: 400px; margin: auto; background: #fff; padding: 1.5rem; border-radius: 8px; }
+ .booking form input, .booking form select, .booking form button { width: 100%; margin-bottom: 1rem; padding: 0.5rem; box-sizing: border-box; }
+ .booking form button { background: #008080; color: #fff; border: none; font-weight: bold; cursor: pointer; }
+ footer { text-align: center; padding: 1rem 0; background: #008080; color: #fff; }
+ </style>
+</head>
+<body>
+
+ <header>
+ <div class="logo-section">
+ <img src="https://via.placeholder.com/60/008080/ffffff?text=SC" alt="SparkleClean Logo" class="logo-img">
+ <h1>SparkleClean Abu Dhabi</h1>
+ </div>
+ </header>
+
+ <nav>
+ <a href="#home">Home</a>
+ <a href="#team">Our Team</a>
+ <a href="#services">Services</a>
+ <a href="#about">About Us</a>
+ </nav>
+
+ <div class="hero" id="home">
+ <h1>Professional Cleaning Services in Abu Dhabi</h1>
+ <p>Reliable, affordable, and high-quality home cleaning tailored to your schedule.</p>
+ </div>
+
+ <div class="team-gallery" id="team">
+ <h2 style="grid-column: 1 / -1; text-align: center; color: #008080;">Meet Our Professional Team</h2>
+ <div class="team-member">
+ <img src="https://via.placeholder.com/250/cccccc/333333?text=Team+Member+1" alt="Team Member 1 - Asian staff in polo shirt">
+ <p>Ahmed - Senior Cleaner</p>
+ </div>
+ <div class="team-member">
+ <img src="https://via.placeholder.com/250/cccccc/333333?text=Team+Member+2" alt="Team Member 2 - Asian staff in polo shirt">
+ <p>Maya - Cleaning Specialist</p>
+ </div>
+ <div class="team-member">
+ <img src="https://via.placeholder.com/250/cccccc/333333?text=Team+Member+3" alt="Team Member 3 - Asian staff in polo shirt">
+ <p>Ravi - Operations Lead</p>
+ </div>
+ <div class="team-member">
+ <img src="https://via.placeholder.com/250/cccccc/333333?text=Team+Member+4" alt="Team Member 4 - Asian staff in polo shirt">
+ <p>Lisa - Customer Care</p>
+ </div>
+ </div>
+
+ <div class="services" id="services">
+ <h2>Our Services</h2>
+ <div class="service-item">
+ <span>Regular Home Cleaning</span>
+ <span>from 30 AED/hr</span>
+ </div>
+ <div class="service-item">
+ <span>Deep Cleaning</span>
+ <span>from 45 AED/hr</span>
+ </div>
+ <div class="service-item">
+ <span>Office Cleaning</span>
+ <span>Contact for Quote</span>
+ </div>
+ </div>
+
+ <div class="booking">
+ <h2>Book a Cleaning Now</h2>
+ <form>
+ <input type="text" placeholder="Your Name" required>
+ <input type="text" placeholder="Your Phone Number" required>
+ <select required>
+ <option value="">Select Service</option>
+ <option>Regular Home Cleaning</option>
+ <option>Deep Cleaning</option>
+ <option>Office Cleaning</option>
+ </select>
+ <input type="datetime-local" required>
+ <button type="submit">Confirm Booking</button>
+ </form>
+ </div>
+
+ <footer>
+ <p>&copy; 2026 SparkleClean Abu Dhabi. All rights reserved.</p>
+ </footer>
+
+</body>
+</html>
